@@ -51,7 +51,7 @@ namespace LatticeTester {
    * `GEN`: a list of retained generators will be sent to a file with extension `.gen`,
    *        in a specific format so this list can be read again for further analysis.
    */
-  // enum OutputType { TERM, RES, TEX, GEN };
+  enum OutputType { TERM, RES, TEX, GEN };
 
   /**
    * Types of problems that LatticeTester can handle.
@@ -93,7 +93,7 @@ namespace LatticeTester {
    * <tt>BOUND_JS</tt>: figure of merit based on
    *     the Joe-Sinescu bound \cite rSIN08a.<br>   ???
    */
-  // enum CriterionType { LENGTH, SPECTRAL, BEYER, PALPHA, BOUND_JS };
+  enum CriterionType { LENGTH, SPECTRAL, BEYER, PALPHA, BOUND_JS };
 
   /**
    * Different types of normalizations that can be used for shortest-vector lengths.

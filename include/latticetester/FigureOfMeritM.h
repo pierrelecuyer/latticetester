@@ -222,6 +222,14 @@ public:
       return m_norma;
    }
 
+
+   /**
+    * Get the t-vector of the FoM.
+    */
+   const NTL::Vec<int64_t> getTVector() const {
+      return m_t;
+   }
+
    /**
     * Returns the square length of the shortest vector for the worst-case projection.
     * The returned value is valid only if the collection level was at least 1.
